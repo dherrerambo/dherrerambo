@@ -4,7 +4,7 @@
 
 ### Data & BI Leader | Estadística Aplicada | Analítica para Decisiones Estratégicas
 
-📍 Cartagena, Colombia &nbsp;·&nbsp; ✉️ [dherrerambo@gmail.com](mailto:dherrerambo@gmail.com) &nbsp;·&nbsp; 📞 +57 310 535 6095
+📍 Cartagena, Colombia &nbsp;·&nbsp; ✉️ [dherrerambo@gmail.com](mailto:dherrerambo@gmail.com) &nbsp;·&nbsp
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dherrerambo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dherrerambo/)
 [![GitHub](https://img.shields.io/badge/GitHub-dherrerambo-181717?style=flat&logo=github&logoColor=white)](https://github.com/dherrerambo)
