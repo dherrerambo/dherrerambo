@@ -38,17 +38,24 @@
 
 ## 🏢 Emprendimiento
 
-<img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" height="56" alt="atypicaldata.co" align="left" style="border-radius:12px; margin-right:16px;">
+<table cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td width="64" valign="middle" style="padding-right:16px;">
+<img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" alt="atypicaldata.co" style="border-radius:12px; display:block;">
+</td>
+<td valign="middle" style="border-left:2px solid #E2A33B; padding-left:16px;">
 
 **[atypicaldata.co](https://atypicaldata.netlify.app/)** · Fundador · CEO
 *"Información ejecutiva, lista para decidir hoy"*
+
+</td>
+</tr>
+</table>
 
 Consultoría analítica y de Business Intelligence para dirección ejecutiva: dashboards y KPIs, gobierno de datos, ciencia de datos (modelos predictivos, segmentación, detección de anomalías), automatización de datos y capacitación en Excel, SQL, Power BI y Python. Track record especializado en analítica del sector salud.
 
 [![Sitio web](https://img.shields.io/badge/Sitio_web-atypicaldata.co-0E1A26?style=flat&logo=googlechrome&logoColor=white)](https://atypicaldata.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-atypicaldata.co%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:atypicaldata.co@gmail.com)
-
-<br clear="left">
 
 <br>
 
