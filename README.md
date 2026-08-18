@@ -38,19 +38,13 @@
 
 ## 🏢 Emprendimiento
 
-<table cellpadding="0" cellspacing="0" border="0" style="border:none; border-collapse:collapse;">
-<tr>
-<td width="64" valign="middle" style="padding-right:16px; border:none;">
-<img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" alt="atypicaldata.co" style="border-radius:12px; display:block;">
-</td>
-<td valign="middle" style="border-left:2px solid #E2A33B; padding-left:16px; border-top:none; border-right:none; border-bottom:none;">
+<img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" align="left" alt="atypicaldata.co" style="border-radius:12px; margin:2px 16px 0 0;">
 
 **[atypicaldata.co](https://atypicaldata.netlify.app/)** · Fundador · CEO
 *"Información ejecutiva, lista para decidir hoy"*
 
-</td>
-</tr>
-</table>
+<br clear="left">
+<br>
 
 Consultoría analítica y de Business Intelligence para dirección ejecutiva: dashboards y KPIs, gobierno de datos, ciencia de datos (modelos predictivos, segmentación, detección de anomalías), automatización de datos y capacitación en Excel, SQL, Power BI y Python. Track record especializado en analítica del sector salud.
 
