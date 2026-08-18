@@ -9,6 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dherrerambo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dherrerambo/)
 [![GitHub](https://img.shields.io/badge/GitHub-dherrerambo-181717?style=flat&logo=github&logoColor=white)](https://github.com/dherrerambo)
 [![Email](https://img.shields.io/badge/Email-dherrerambo%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dherrerambo@gmail.com)
+[![atypicaldata.co](https://img.shields.io/badge/Fundador·CEO-atypicaldata.co-E2A33B?style=flat&logo=googleanalytics&logoColor=white)](https://atypicaldata.netlify.app/)
 
 </div>
 
@@ -22,6 +23,7 @@
 
 ## 🧭 Contenido
 
+- [Emprendimiento](#-emprendimiento)
 - [Stack Tecnológico](#-stack-tecnológico)
 - [Experiencia Laboral](#-experiencia-laboral)
 - [Educación](#-educación)
@@ -31,6 +33,22 @@
 - [Diplomados y Formación Continua](#-diplomados-y-formación-continua)
 - [Cursos Adicionales](#-cursos-adicionales)
 - [Contacto](#-contacto)
+
+<br>
+
+## 🏢 Emprendimiento
+
+<img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" height="56" alt="atypicaldata.co" align="left" style="border-radius:12px; margin-right:16px;">
+
+**[atypicaldata.co](https://atypicaldata.netlify.app/)** · Fundador · CEO
+*"Información ejecutiva, lista para decidir hoy"*
+
+Consultoría analítica y de Business Intelligence para dirección ejecutiva: dashboards y KPIs, gobierno de datos, ciencia de datos (modelos predictivos, segmentación, detección de anomalías), automatización de datos y capacitación en Excel, SQL, Power BI y Python. Track record especializado en analítica del sector salud.
+
+[![Sitio web](https://img.shields.io/badge/Sitio_web-atypicaldata.co-0E1A26?style=flat&logo=googlechrome&logoColor=white)](https://atypicaldata.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-atypicaldata.co%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:atypicaldata.co@gmail.com)
+
+<br clear="left">
 
 <br>
 
