@@ -38,12 +38,12 @@
 
 ## 🏢 Emprendimiento
 
-<table cellpadding="0" cellspacing="0" border="0">
+<table cellpadding="0" cellspacing="0" border="0" style="border:none; border-collapse:collapse;">
 <tr>
-<td width="64" valign="middle" style="padding-right:16px;">
+<td width="64" valign="middle" style="padding-right:16px; border:none;">
 <img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" alt="atypicaldata.co" style="border-radius:12px; display:block;">
 </td>
-<td valign="middle" style="border-left:2px solid #E2A33B; padding-left:16px;">
+<td valign="middle" style="border-left:2px solid #E2A33B; padding-left:16px; border-top:none; border-right:none; border-bottom:none;">
 
 **[atypicaldata.co](https://atypicaldata.netlify.app/)** · Fundador · CEO
 *"Información ejecutiva, lista para decidir hoy"*
