@@ -1,0 +1,436 @@
+%% DHM_20261211: version extensa (academica). Marca atypicaldata.
+%% ------------------------ Identificacion
+\newcommand{\NombresApellidos}{Diego Ernesto Herrera Malambo}
+
+%% ------------------------ Contacto
+\newcommand{\Location}{Cartagena, Colombia}
+\newcommand{\Celular}{\hrefWithoutArrow{tel:+573105356095}{+57 310 535 6095}}
+\newcommand{\Email}{\hrefWithoutArrow{mailto:dherrerambo@gmail.com}{dherrerambo@gmail.com}}
+\newcommand{\GitHub}{\hrefWithoutArrow{https://github.com/dherrerambo}{github.com/dherrerambo}}
+\newcommand{\Web}{\hrefWithoutArrow{https://atypicaldata.netlify.app/}{atypicaldata.netlify.app}}
+\newcommand{\LinkedIn}{\hrefWithoutArrow{https://www.linkedin.com/in/dherrerambo/}{linkedin.com/in/dherrerambo}}
+
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=1.8 cm, % seperation between body and page edge from the top
+    bottom=1.8 cm, % seperation between body and page edge from the bottom
+    left=2 cm, % seperation between body and page edge from the left
+    right=2 cm, % seperation between body and page edge from the right
+    footskip=1.0 cm, % seperation between body and footer
+    % showframe % for debugging 
+]{geometry} % for adjusting page geometry
+\usepackage{titlesec} % for customizing section titles
+\usepackage{tabularx} % for making tables with fixed width columns
+\usepackage{array} % tabularx requires this
+\usepackage[dvipsnames]{xcolor} % for coloring text
+
+% ---- Modern color palette (BI / Data sector) ----
+% ---- Paleta de marca atypicaldata.co (tomada del logo) ----
+\definecolor{brandNavy}{HTML}{0F1A25}   % azul noche del logo
+\definecolor{brandAmber}{HTML}{E0A23E}  % ámbar del punto del logo
+\definecolor{brandPaper}{HTML}{F7F7F3}  % fondo crema
+\colorlet{primaryColor}{brandNavy}
+\colorlet{primaryColorLight}{brandPaper}
+\colorlet{darkColor}{brandNavy}
+\definecolor{grayText}{HTML}{6B7280}
+
+\usepackage[T1]{fontenc}
+\usepackage[default]{lato} % texto
+\usepackage[lining,nosfdefault]{raleway} % títulos
+\newcommand{\headfont}{\fontfamily{Raleway-TLF}\selectfont}
+\usepackage{enumitem} % for customizing lists
+\usepackage{fontawesome5} % for using icons
+\usepackage{amsmath} % for math
+\usepackage[most]{tcolorbox} % for skill chips / tags
+\usepackage[
+    pdftitle={Hoja de vida extensa - Diego Ernesto Herrera Malambo},
+    pdfauthor= Diego Ernesto Herrera Malambo,
+    pdfcreator={LaTeX},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} % for links, metadata and bookmarks
+\usepackage[pscoord]{eso-pic} % for floating text on the page
+\usepackage{calc} % for calculating lengths
+\usepackage{bookmark} % for bookmarks
+\usepackage{lastpage} % for getting the total number of pages
+\usepackage{changepage} % for one column entries (adjustwidth environment)
+\usepackage{paracol} % for two and three column entries
+\usepackage{ifthen} % for conditional statements
+\usepackage{needspace} % for avoiding page brake right after the section title
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[utf8]{inputenc}
+\fi
+
+% ---- Skill chip command (modern tag/badge style) ----
+\newtcbox{\skillchip}[1][primaryColor]{
+    on line, arc=3pt, colback=#1!8, colframe=#1!70,
+    boxrule=0.5pt, left=5pt, right=5pt, top=2pt, bottom=2pt,
+    fontupper=\small\selectfont, boxsep=0pt
+}
+
+
+
+% Some settings:
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} % remove space before adjustwidth environment
+\pagestyle{empty} % no header or footer
+\setcounter{secnumdepth}{0} % no section numbering
+\setlength{\parindent}{0pt} % no indentation
+\setlength{\topskip}{0pt} % no top skip
+\setlength{\columnsep}{0cm} % set column seperation
+\makeatletter
+\let\ps@customFooterStyle\ps@plain % Copy the plain style to customFooterStyle
+\patchcmd{\ps@customFooterStyle}{\thepage}{
+    \color{grayText}\textit{\small \NombresApellidos \, \textbullet \, Página \thepage{} de \pageref*{LastPage}}
+}{}{} % replace number by desired string
+\makeatother
+\pagestyle{customFooterStyle}
+
+% ---- Modern section titles: colored bar + small icon-like accent ----
+\titleformat{\section}
+    {\needspace{4\baselineskip}\headfont\bfseries\Large\color{darkColor}}
+    {}{0pt}
+    {\raisebox{0.02cm}{\textcolor{brandAmber}{\rule{0.22cm}{0.22cm}}}\hspace{0.22cm}}
+    [\vspace{-0.15cm}\textcolor{brandNavy!25}{\titlerule[0.8pt]}]
+
+\titlespacing{\section}{
+    % left space:
+    -1pt
+}{
+    % top space:
+    0.35 cm
+}{
+    % bottom space:
+    0.2 cm
+} % section title spacing
+
+\renewcommand\labelitemi{\textcolor{brandAmber}{\small\faCaretRight}} % custom modern bullet points
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0.4 cm + 10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.10 cm,
+        parsep=0.10 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights for bullet entries
+
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0.2 cm + 0.00001 cm
+    }{
+        0.2 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+} % new environment for one column entries
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.3 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \color{grayText}\secondColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for two column entries
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+} % new environment for the header
+
+
+% save the original href command in a new command:
+\let\hrefWithoutArrow\href
+
+% new command for external links:
+\renewcommand{\href}[2]{\hrefWithoutArrow{#1}{\ifthenelse{\equal{#2}{}}{ }{#2 }\raisebox{.15ex}{\footnotesize \faExternalLink*}}}
+
+
+
+% Ajustes de densidad para 2 páginas
+\newgeometry{top=1.4cm,bottom=1.5cm,left=1.8cm,right=1.8cm,footskip=0.8cm}
+\titlespacing{\section}{-1pt}{0.30 cm}{0.15 cm}
+\renewenvironment{highlights}{
+    \begin{itemize}[topsep=0.05 cm, parsep=0.02 cm, partopsep=0pt, itemsep=0.04 cm, leftmargin=0.4 cm + 10pt]
+}{\end{itemize}}
+\newcommand{\sep}{\hspace{0.30 cm}{\color{brandAmber}\textbullet}\hspace{0.30 cm}}
+
+
+\begin{document}
+
+\begin{header}
+    {\headfont\bfseries\fontsize{24 pt}{24 pt}\selectfont \color{darkColor}\NombresApellidos\textcolor{brandAmber}{.}}
+
+    \vspace{0.12 cm}
+
+    {\large\color{brandNavy}\textbf{Magíster en Estadística Aplicada}\,\textcolor{brandAmber}{\textbar}\, Analítica de Datos y BI \,\textcolor{brandAmber}{\textbar}\, Docencia e investigación}
+
+    \vspace{0.12 cm}
+
+    \small
+    \mbox{{\color{primaryColor}\footnotesize\faMapMarker*}\hspace*{0.13cm}\Location}\sep
+    \mbox{{\color{primaryColor}\footnotesize\faEnvelope[regular]}\hspace*{0.13cm}\Email}\sep
+    \mbox{{\color{primaryColor}\footnotesize\faPhone*}\hspace*{0.13cm}\Celular}\\
+    \mbox{{\color{primaryColor}\footnotesize\faLinkedinIn}\hspace*{0.13cm}\LinkedIn}\sep
+    \mbox{{\color{primaryColor}\footnotesize\faGithub}\hspace*{0.13cm}\GitHub}\sep
+    \mbox{{\color{primaryColor}\footnotesize\faGlobe}\hspace*{0.13cm}\Web}
+\end{header}
+
+\section{Perfil}
+\begin{onecolentry}
+\begin{tcolorbox}[enhanced, breakable, colback=brandPaper, colframe=brandAmber,
+    boxrule=0pt, leftrule=2.2pt, arc=0pt, outer arc=0pt, left=10pt, right=8pt, top=6pt, bottom=6pt, boxsep=0pt]
+Magíster en Estadística Aplicada con más de 12 años de experiencia en analítica y BI en el sector salud colombiano, y experiencia docente en posgrado en la Universidad de Cartagena y la Corporación Universitaria Rafael Núñez. Mi investigación aplica aprendizaje automático no supervisado a la detección de anomalías en los Registros Individuales de Prestación de Servicios de Salud (RIPS), con un artículo en IEEE como autor principal. Combino la práctica en una EPS de alcance nacional con la formación de profesionales en analítica de datos, inteligencia de negocios y gestión de la facturación en salud.
+
+\vspace{0.12 cm}
+\textbf{Líneas de trabajo:} \textit{Detección de anomalías \textbullet\ Machine learning no supervisado \textbullet\ Estadística aplicada \textbullet\ Analítica en salud (RIPS, CAC) \textbullet\ Docencia en analítica y BI}
+\end{tcolorbox}
+\end{onecolentry}
+
+\section{Educación}
+
+\begin{twocolentry}{\textit{Oct. 2025}}
+    \textbf{Maestría en Estadística Aplicada}\\
+    \textit{Universidad Tecnológica de Bolívar (UTB)}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item \textbf{Línea de investigación:} detección de anomalías mediante métodos no supervisados en registros administrativos de prestación de servicios de salud (RIPS).
+    \item \textbf{Trabajo de grado:} \href{https://primo.utb.edu.co/permalink/57UTB_INST/1rvrphv/alma99694431305731}{Detección de anomalías con técnicas no supervisadas de aprendizaje automático: aplicación a los Registros Individuales de Prestación de Servicios de Salud (RIPS)}. Código y experimentos en \hrefWithoutArrow{https://github.com/dherrerambo/RepoTesisAnomDetect}{github.com/dherrerambo/RepoTesisAnomDetect}.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.10 cm}
+\begin{twocolentry}{\textit{Jun. 2019}}
+    \textbf{Especialización en Gestión de Proyectos}\\
+    \textit{Universidad Nacional Abierta y a Distancia (UNAD)}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item \textbf{Trabajo de grado:} Constitución de una empresa de servicios de asistencia técnica en el campo del mantenimiento residencial en Cartagena, Bolívar.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.10 cm}
+\begin{twocolentry}{\textit{Mar. 2010}}
+    \textbf{Administración de Empresas}\\
+    \textit{Universidad Tecnológica de Bolívar (UTB)}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item \textbf{Trabajo de grado:} \href{https://primo.utb.edu.co/permalink/57UTB_INST/1ce09b5/alma990000307950205731}{Caracterización de las empresas Mipyme asociadas a Fenalco-Cartagena: sector licores y abarrotes}.
+\end{highlights}
+\end{onecolentry}
+
+\section{Experiencia docente}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{21 ago. -- 4 sep. 2026}}
+    \textbf{Módulo: Analítica y Modelamiento de Datos (24 h)}\\
+    \textit{Corporación Universitaria Rafael Núñez, Especialización en Analítica de Datos}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Dicté el módulo de Analítica y Modelamiento de Datos (24 horas) de la Especialización en Analítica de Datos, como docente de hora cátedra.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.10 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{2026-1 y 2026-2 (cohortes 19 y 20)}}
+    \textbf{Módulo: Gestión de Facturación y Cuentas Médicas (24 h por cohorte)}\\
+    \textit{Universidad de Cartagena, Especialización en Gerencia en Salud}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Docente invitado del Diplomado en Gestión de Redes Integrales e Integradas en Salud, ofertado como opción de grado de la Especialización en Gerencia en Salud (Facultad de Ciencias Económicas).
+    \item Diseñé y dicté el módulo, con una visión integral de la facturación y las cuentas médicas, a 14 estudiantes en la cohorte 19 (2026-1).
+\end{highlights}
+\end{onecolentry}
+\vspace{0.10 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{24 oct. -- 8 nov. 2022}}
+    \textbf{Módulo: Inteligencia de Negocios (30 h)}\\
+    \textit{Corporación Universitaria Rafael Núñez, Curso de Actualización en Analítica de Datos}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Capacité en Power BI a 8 estudiantes de Ingeniería de Sistemas y guié el desarrollo de un plan de inteligencia de negocios como opción de grado.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.10 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{Sep. 2019}}
+    \textbf{Capacitador de Power BI e implementador de seguimiento (36 h)}\\
+    \textit{ALZAK Foundation}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Capacité a 5 trabajadores de una IPS de Cartagena en Power BI e implementé informes de seguimiento a contratos PGP (régimen contributivo y subsidiado), con enfoque en transferencia de conocimiento para la replicabilidad interna. \hrefWithoutArrow{https://github.com/dherrerambo/Capacitacion_PowerBi}{Repositorio}.
+\end{highlights}
+\end{onecolentry}
+
+\section{Publicaciones}
+\begin{onecolentry}
+\begin{highlights}
+    \item \textbf{A proposed method to validate anomalies detected with unsupervised models.} Autor principal. IEEE Colombian Caribbean Conference (C3), nov. 2023. \href{https://ieeexplore.ieee.org/document/10436300}{DOI 10.1109/C358072.2023.10436300}
+    \item \textbf{Detección de anomalías con técnicas no supervisadas: impacto en la implementación de modelos de clasificación.} Póster, coautor. V International Workshop on Applied Statistic and Data Science, sep. 2023 (libro de resúmenes, p. 24). \href{https://repositorio.utb.edu.co/entities/publication/d14c6f89-bce2-411b-80e6-551c7ba2b039}{Repositorio UTB}
+    \item \textbf{Determinantes de estancia prolongada de neonatos en una unidad de cuidados intensivos.} Coautor. Revista Ciencias de la Salud, vol. 16, n.º 2, jun. 2019. \href{https://doi.org/10.12804/revistas.urosario.edu.co/revsalud/a.7928}{DOI}
+    \item \textbf{Survival of Patients with Diabetes Mellitus by Residential Area in Colombia, 2008--2017.} Coautor. ISPOR 2018 (Baltimore), Value in Health, vol. 21, supl. 1, may. 2018. \href{https://doi.org/10.1016/j.jval.2018.04.537}{DOI}
+    \item \textbf{Frecuencia de enfermedades huérfanas en Cartagena de Indias, Colombia.} Coautor. Revista de Salud Pública, feb. 2017. \href{https://doi.org/10.15446/rsap.v18n6.53962}{DOI}
+\end{highlights}
+\end{onecolentry}
+
+\section{Proyectos y repositorios}
+\begin{onecolentry}
+\begin{highlights}
+    \item \hrefWithoutArrow{https://github.com/dherrerambo/RepoTesisAnomDetect}{\textbf{RepoTesisAnomDetect.}} Lógica y experimentación de la tesis de maestría sobre detección de anomalías con técnicas no supervisadas. SQL, Power BI, Excel, Snowflake y AWS (Athena, Glue, Lambda, SageMaker).
+    \item \hrefWithoutArrow{https://github.com/dherrerambo/datos.gov.co}{\textbf{datos.gov.co.}} Consumo de tablas de datos abiertos con Python (Pandas, Sodapy) para distintos procesos analíticos.
+    \item \hrefWithoutArrow{https://github.com/dherrerambo/Capacitacion_PowerBi}{\textbf{Capacitacion\_PowerBi.}} Material y reportes de la capacitación en Power BI para el seguimiento de contratos PGP.
+\end{highlights}
+\end{onecolentry}
+
+\section{Experiencia profesional}
+
+\begin{twocolentry}{\textit{Cartagena, CO \textendash\ Híbrido}\\\textit{Nov. 2025 -- Actualidad}}
+    \textbf{CEO y Fundador}\\
+    \textit{\hrefWithoutArrow{https://atypicaldata.netlify.app/}{atypicaldata.co}, consultoría independiente}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Diseñamos analítica e inteligencia de negocios pensadas para la mesa directiva: diagnóstico de datos, soluciones de BI y ciencia de datos, capacitación y cumplimiento normativo en salud.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.12 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{Nov. 2025 -- Actualidad}}
+    \textbf{Coordinador de Seguimiento a la Red}\\
+    \textit{Coosalud EPS SA}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Diseñé y lideré la implementación de un dashboard de seguimiento a cerca de 1.000 prestadores y más de 3.000 contratos, que consolida facturación, condiciones de contratación y comparativos mes a mes.
+    \item Desarrollé el módulo de resultados de las evaluaciones mensuales a prestadores, integrado al dashboard de seguimiento a la red.
+    \item Articulo con Riesgo en Salud, Tecnologías en Salud, Contratación y Cuentas Médicas el seguimiento a indicadores de gestión, hospitalarios y de cumplimiento contractual (actividades y presupuesto).
+\end{highlights}
+\end{onecolentry}
+\vspace{0.12 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{May. 2018 -- Oct. 2025}}
+    \textbf{Analista de Información}\\
+    \textit{Coosalud EPS SA}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Implementé una arquitectura analítica de Data Warehouse y Data Lake que redujo en 30\% los tiempos de procesamiento para la generación de informes (línea base: 10 días por solicitud). Con flujos reutilizables, las solicitudes recurrentes pasaron a resolverse en minutos.
+    \item Construí un pipeline de migración de Salesforce a AWS (S3, Glue, Lambda, Athena) con validación de consistencia y actualización automatizada.
+    \item Diseñé y mantuve el dashboard central de consumo (cantidades y costos), de uso diario por la Gerencia General y las Direcciones Nacionales y Regionales, alimentado con auditoría de facturación y RIPS.
+    \item Lideré la estructuración inicial de una Nota Técnica de alcance nacional y la estandarización de agrupadores de servicios y diagnósticos. Se suspendió por decisión administrativa.
+    \item Desarrollé modelos de costos y proyecciones financieras para la planificación presupuestal y la estimación de necesidades de consumo de la población afiliada.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.12 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{Feb. 2015 -- Abr. 2018}}
+    \textbf{Asistente de Riesgo en Salud}\\
+    \textit{Coosalud EPS SA}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Estructuré desde cero el proceso de reporte de la Cuenta de Alto Costo (CAC) en la EPS. Las bases metodológicas quedaron luego a cargo de un equipo dedicado.
+    \item Diseñé una solución de BI de extremo a extremo para el seguimiento a cohortes de riesgo (cardiovascular, renal, materno-perinatal, hemofilia, huérfanas, entre otras): captura, base de datos, tableros y manuales de proceso.
+    \item Estandaricé la entrega de reportes de las sucursales a nivel nacional, mejorando la calidad y la oportunidad de la información.
+    \item Garanticé el cumplimiento oportuno de reportes normativos: Sivigila, CAC y Resoluciones 0256/2016, 1536/2015 y 4505/2012.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.12 cm}
+
+\begin{twocolentry}{\textit{Barranquilla, CO}\\\textit{Ago. 2014 -- Ene. 2015}}
+    \textbf{Coordinador Informático en Salud}\\
+    \textit{Salud Familiar IPS SA}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Gestioné la transferencia de información de salud al cliente y elaboré los reportes de hallazgos del proceso.
+\end{highlights}
+\end{onecolentry}
+\vspace{0.12 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{Nov. 2010 -- Jun. 2014}}
+    \textbf{Asistente Administrativo y de Investigación}\\
+    \textit{Universidad de Cartagena, Doctorado en Medicina Tropical}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Apoyé procesos académico-administrativos y la gestión de proyectos de investigación del Doctorado en Medicina Tropical (SUE Caribe).
+\end{highlights}
+\end{onecolentry}
+\vspace{0.12 cm}
+
+\begin{twocolentry}{\textit{Cartagena, CO}\\\textit{Feb. 2010 -- Abr. 2010}}
+    \textbf{Coordinador de Digitadores}\\
+    \textit{Universidad de Cartagena, Doctorado en Medicina Tropical}
+\end{twocolentry}
+\begin{onecolentry}
+\begin{highlights}
+    \item Coordiné y capacité al equipo de digitación del proyecto de Vigilancia y Control de Enfermedades Transmitidas por Roedores (Grupo de Investigación UNIMOL).
+\end{highlights}
+\end{onecolentry}
+
+\section{Tecnologías}
+\begin{onecolentry}
+    \textbf{\color{darkColor}Lenguajes:}\hspace{4pt}
+    \skillchip{Python \textbullet\ Avanzado}\hspace{3pt}
+    \skillchip{SQL \textbullet\ Avanzado}\hspace{3pt}
+    \skillchip{DAX \textbullet\ Avanzado}\hspace{3pt}
+    \skillchip[grayText]{R \textbullet\ Intermedio}\hspace{3pt}
+    \skillchip[grayText]{Spark \textbullet\ Básico}\\[5pt]
+    \textbf{\color{darkColor}BI:}\hspace{4pt}
+    \skillchip{Power BI \textbullet\ Avanzado}\hspace{3pt}
+    \skillchip{Power Query \textbullet\ Avanzado}\hspace{3pt}
+    \skillchip[grayText]{Tableau \textbullet\ Intermedio}\hspace{3pt}
+    \skillchip[grayText]{Excel avanzado}\\[5pt]
+    \textbf{\color{darkColor}Cloud y datos:}\hspace{4pt}
+    \skillchip[grayText]{AWS: S3, Glue, Lambda, Athena \textbullet\ Intermedio}\hspace{3pt}
+    \skillchip[grayText]{Snowflake \textbullet\ Intermedio}\\[5pt]
+    \textbf{\color{darkColor}Métodos:}\hspace{4pt}
+    \skillchip[grayText]{Machine learning no supervisado}\hspace{3pt}
+    \skillchip[grayText]{Detección de anomalías}\hspace{3pt}
+    \skillchip[grayText]{Estadística aplicada}\\[5pt]
+    \textbf{\color{darkColor}Entornos:}\hspace{4pt}
+    \skillchip[grayText]{Jupyter Notebooks}\hspace{3pt}
+    \skillchip[grayText]{Google Colab}\hspace{3pt}
+    \skillchip[grayText]{VS Code}
+\end{onecolentry}
+
+\section{Formación complementaria}
+\begin{onecolentry}
+\begin{highlights}
+    \item \textbf{Diplomados:} \hrefWithoutArrow{https://www.credential.net/ca84c00e-5554-47e4-8054-8c2b41a3888f}{Ciencia de Datos, DS4A} (Correlation One, 2019) \textbullet\ Big Data \& Business Analytics (U. de La Sabana, 2019) \textbullet\ Business Intelligence \& Data Mining (U. El Bosque, 2016) \textbullet\ Formación Pedagógica para la Educación Superior (U. de Cartagena, 2014).
+    \item \textbf{Cursos:} AWS Cloud Practitioner Essentials (AWS, may. 2021) \textbullet\ Gestión de datos y servicios a través de las TIC (Cuenta de Alto Costo, dic. 2020) \textbullet\ How to Win a Data Science Competition: Learn from Top Kagglers (Coursera, nov. 2020) \textbullet\ Google Cloud Platform Big Data and ML Fundamentals (sep. 2020) \textbullet\ Análisis de Información con Tableau (Udemy, mar. 2020) \textbullet\ Machine Learning With Big Data (UC San Diego, feb. 2020) \textbullet\ Big data: adquisición y almacenamiento (U. Autónoma de Barcelona, ene. 2020) \textbullet\ Data Analysis with Python (IBM, ene. 2020) \textbullet\ Formación en Power BI (Udemy, Business Insights, 2017--2019) \textbullet\ Auditor interno (ICONTEC, jun. 2018).
+\end{highlights}
+\end{onecolentry}
+
+\end{document}
