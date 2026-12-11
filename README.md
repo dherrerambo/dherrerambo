@@ -172,9 +172,9 @@ Docente de educación superior en analítica de datos, inteligencia de negocios 
 | Módulo / Curso | Institución | Programa y alcance | Fecha |
 |---|---|---|---|
 | Analítica y Modelamiento de Datos (24 hrs) | Corporación Universitaria Rafael Núñez | Especialización en Analítica de Datos | Ago–Sep. 2026 |
-| Gestión de Facturación y Cuentas Médicas (24 hrs por cohorte) | Universidad de Cartagena | Docente invitado, Diplomado en Gestión de Redes Integrales e Integradas en Salud (opción de grado, Esp. en Gerencia en Salud) · Cohortes 19 y 20 · 14 estudiantes en la cohorte 19 | 2026 |
-| Inteligencia de Negocios (30 hrs) | Corporación Universitaria Rafael Núñez | Opción de grado, Ing. de Sistemas · 8 estudiantes | Oct–Nov. 2022 |
-| Capacitador Power BI / Implementador de Seguimiento (36 hrs) | ALZAK Foundation | 5 profesionales de una IPS · [repo](https://github.com/dherrerambo/Capacitacion_PowerBi) | Sept. 2019 |
+| Gestión de Facturación y Cuentas Médicas (24 hrs por cohorte) | Universidad de Cartagena | Docente invitado, Diplomado en Gestión de Redes Integrales e Integradas en Salud (opción de grado, Esp. en Gerencia en Salud) · Cohortes 19 y 20 | 2026 |
+| Inteligencia de Negocios (30 hrs) | Corporación Universitaria Rafael Núñez | Opción de grado, Ing. de Sistemas | Oct–Nov. 2022 |
+| Capacitador Power BI / Implementador de Seguimiento (36 hrs) | ALZAK Foundation | Equipo de una IPS · [repo](https://github.com/dherrerambo/Capacitacion_PowerBi) | Sept. 2019 |
 
 <br>
 
