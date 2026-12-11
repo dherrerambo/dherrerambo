@@ -2,7 +2,7 @@
 
 # Diego Ernesto Herrera Malambo
 
-### Data & BI Leader | Estadística Aplicada | Analítica para Decisiones Estratégicas
+### Data & BI Leader · Estadística Aplicada · Docencia en Analítica
 
 📍 Cartagena, Colombia &nbsp;·&nbsp; ✉️ [dherrerambo@gmail.com](mailto:dherrerambo@gmail.com)
 
@@ -11,11 +11,15 @@
 [![Email](https://img.shields.io/badge/Email-dherrerambo%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dherrerambo@gmail.com)
 [![atypicaldata.co](https://img.shields.io/badge/Fundador·CEO-atypicaldata.co-E2A33B?style=flat&logo=googleanalytics&logoColor=white)](https://atypicaldata.netlify.app/)
 
+![Sector Salud](https://img.shields.io/badge/12%2B_años-Analítica_en_Salud-0E1A26?style=flat)
+![Maestría](https://img.shields.io/badge/MSc-Estadística_Aplicada-0E1A26?style=flat&logo=googlescholar&logoColor=E2A33B)
+![Docencia](https://img.shields.io/badge/Docente-Educación_Superior-0E1A26?style=flat&logo=educative&logoColor=E2A33B)
+
 </div>
 
 <br>
 
-> Transformo datos complejos en decisiones estratégicas. Con más de 12 años liderando analítica en el sector salud y formación en Administración, Gestión de Proyectos y Estadística Aplicada, he diseñado soluciones de BI y modelos analíticos que redujeron en **30%** los tiempos de entrega de información crítica para la toma de decisiones. Domino Power BI, SQL, Python y Snowflake para convertir grandes volúmenes de datos en información accionable para la alta dirección.
+> Transformo datos complejos en decisiones estratégicas. Con más de 12 años liderando analítica en el sector salud y formación en Administración, Gestión de Proyectos y Estadística Aplicada, he diseñado soluciones de BI y modelos analíticos que redujeron en **30%** los tiempos de entrega de información crítica para la toma de decisiones. Domino Power BI, SQL, Python y Snowflake para convertir grandes volúmenes de datos en información accionable para la alta dirección, y llevo ese conocimiento al aula como docente de educación superior.
 
 **Componentes estratégicos:** Gestión Integral de Redes · Analítica Avanzada y Ciencia de Datos · Gestión de Riesgo en Salud · Reportes Normativos · Liderazgo y Transformación Digital
 
@@ -23,6 +27,7 @@
 
 ## 🧭 Contenido
 
+- [Qué hago](#-qué-hago)
 - [Emprendimiento](#-emprendimiento)
 - [Stack Tecnológico](#-stack-tecnológico)
 - [Experiencia Laboral](#-experiencia-laboral)
@@ -36,9 +41,21 @@
 
 <br>
 
+## 🎯 Qué hago
+
+| | Área | En qué se traduce |
+|:-:|---|---|
+| 📊 | **Business Intelligence** | Dashboards y KPIs para dirección ejecutiva: seguimiento a la red de prestadores, consumo y costos. |
+| 🏗 | **Arquitectura de datos** | Data Warehouse, Data Lake y pipelines en AWS que reducen tiempos de procesamiento y entrega de informes. |
+| 🤖 | **Ciencia de datos** | Detección de anomalías con aprendizaje no supervisado, modelos de costos y proyecciones. |
+| 🏥 | **Analítica en salud** | Gestión de riesgo, reportes normativos (Sivigila, CAC, RIPS) y gestión integral de redes. |
+| 👨‍🏫 | **Docencia** | Módulos de analítica, inteligencia de negocios, Power BI y facturación en salud en posgrado y opción de grado. |
+
+<br>
+
 ## 🏢 Emprendimiento
 
-<img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" align="left" alt="atypicaldata.co" style="border-radius:12px; margin:2px 16px 0 0;">
+<img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" align="left" alt="atypicaldata.co">
 
 **[atypicaldata.co](https://atypicaldata.netlify.app/)** · Fundador · CEO
 *"Información ejecutiva, lista para decidir hoy"*
@@ -74,11 +91,18 @@ Consultoría analítica y de Business Intelligence para dirección ejecutiva: da
 ![AWS](https://img.shields.io/badge/AWS-Intermedio-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-Intermedio-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
+**IA generativa**
+
+![LLMs](https://img.shields.io/badge/LLMs-Claude_·_Gemini_·_ChatGPT-0E1A26?style=for-the-badge&logoColor=E2A33B)
+
+Documentación de procesos, análisis exploratorio y desarrollo de código, con revisión humana de los resultados.
+
 **Entornos & Ofimática**
 
 ![Jupyter](https://img.shields.io/badge/Jupyter_Notebooks-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel_Avanzado-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
 
 <br>
 
@@ -87,9 +111,11 @@ Consultoría analítica y de Business Intelligence para dirección ejecutiva: da
 ### Coordinador de Seguimiento a la Red
 **Coosalud EPS SA** · Cartagena, CO · `Nov.2025 — Actualidad`
 
-- Diseñé y lideré la implementación de un dashboard de seguimiento a ~1.000 prestadores y +3.000 contratos, consolidando facturación, detalles de contratación y comparativos mes a mes para la toma de decisiones gerenciales.
-- Desarrollé el módulo de resultados de evaluaciones mensuales a prestadores, integrado al dashboard de seguimiento a la red.
-- Articulo con las áreas de Riesgo en Salud, Tecnologías en Salud, Contratación y Cuentas Médicas para el seguimiento a indicadores de gestión, hospitalarios y de cumplimiento contractual (actividades y presupuesto).
+- Coordino el equipo de seguimiento (dos analistas): asigno la carga de trabajo, reviso las evaluaciones de contratos antes de enviarlas a los supervisores y consolido los resultados para la Dirección y la Vicepresidencia de Salud.
+- Diseño las metodologías de evaluación por modalidad (cápita, PGP, evento y paquete), actualizo manuales, procedimientos y formatos del proceso, y respondo requerimientos de entes de control y hallazgos de auditoría interna.
+- Consumo los tableros e indicadores que generan otras áreas y articulo con Cuentas Médicas, Contratación, Tecnologías en Salud y Gobierno de Datos los insumos del seguimiento; soy enlace técnico en las reuniones con prestadores. Los analistas operan el flujo de datos y el dashboard de seguimiento; intervengo ante inconvenientes y en las definiciones de fondo.
+- Puse en marcha el área (planeación de nov. a dic. 2025, operación desde ene. 2026) sin metodologías ni lineamientos previos: hoy cuenta con metodologías, manuales y formatos, y con un repositorio de más de 3.000 informes de seguimiento.
+- Diseñé la arquitectura del flujo de datos y lideré el dashboard de seguimiento a cerca de 900 prestadores y más de 3.000 contratos, que consolida facturación, condiciones de contratación, comparativos mes a mes y los resultados de las evaluaciones mensuales.
 
 ### Analista de Información
 **Coosalud EPS SA** · Cartagena, CO · `May.2018 — Oct.2025`
@@ -141,10 +167,13 @@ Coordiné y capacité al equipo de digitación para el proyecto de vigilancia de
 
 ## 👨‍🏫 Experiencia Docente
 
-| Módulo / Curso | Institución | Alcance | Fecha |
+Docente de educación superior en analítica de datos, inteligencia de negocios y gestión en salud, con formación pedagógica certificada ([Formación Pedagógica para la Educación Superior](#-diplomados-y-formación-continua), Universidad de Cartagena).
+
+| Módulo / Curso | Institución | Programa y alcance | Fecha |
 |---|---|---|---|
-| Facturación y Cuentas Médicas (24 hrs) | Universidad de Cartagena | Diplomado opción de grado, Gerencia de Salud · 14 estudiantes | May. 2026 |
-| Inteligencia de Negocios (30 hrs) | Corporación Universitaria Rafael Núñez | Opción de grado, Ing. de Sistemas · 8 estudiantes | Sept–Oct. 2022 |
+| Analítica y Modelamiento de Datos (24 hrs) | Corporación Universitaria Rafael Núñez | Especialización en Analítica de Datos | Ago–Sep. 2026 |
+| Gestión de Facturación y Cuentas Médicas (24 hrs por cohorte) | Universidad de Cartagena | Docente invitado, Diplomado en Gestión de Redes Integrales e Integradas en Salud (opción de grado, Esp. en Gerencia en Salud) · Cohortes 19 y 20 · 14 estudiantes en la cohorte 19 | 2026 |
+| Inteligencia de Negocios (30 hrs) | Corporación Universitaria Rafael Núñez | Opción de grado, Ing. de Sistemas · 8 estudiantes | Oct–Nov. 2022 |
 | Capacitador Power BI / Implementador de Seguimiento (36 hrs) | ALZAK Foundation | 5 profesionales de una IPS · [repo](https://github.com/dherrerambo/Capacitacion_PowerBi) | Sept. 2019 |
 
 <br>
@@ -180,6 +209,11 @@ Disposición de tablas de datos abiertos en Python.
 - Consumo de tablas públicas de datos abiertos para uso en distintos procesos.
 - **Stack:** Python · Pandas · Sodapy
 
+### 🎓 [Capacitacion_PowerBi](https://github.com/dherrerambo/Capacitacion_PowerBi)
+Material de la capacitación en Power BI para profesionales de una IPS.
+- Enfoque en transferencia de conocimiento para que el equipo pueda replicar los informes de seguimiento.
+- **Stack:** Power BI · DAX · Power Query
+
 <br>
 
 ## 📚 Diplomados y Formación Continua
@@ -198,7 +232,7 @@ Disposición de tablas de datos abiertos en Python.
 ## 📜 Cursos Adicionales
 
 <details>
-<summary><b>Ver los 9 cursos y certificaciones</b></summary>
+<summary><b>Ver los 10 cursos y certificaciones</b></summary>
 <br>
 
 | Curso | Institución | Fecha |
@@ -222,11 +256,12 @@ Disposición de tablas de datos abiertos en Python.
 
 <div align="center">
 
-¿Hablamos? Siempre abierto a conectar con perfiles de datos, BI y liderazgo analítico.
+¿Hablamos? Siempre abierto a conectar con perfiles de datos, BI, liderazgo analítico y docencia.
 
 [![LinkedIn](https://img.shields.io/badge/Conectemos_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dherrerambo/)
 [![Email](https://img.shields.io/badge/Escríbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dherrerambo@gmail.com)
+[![atypicaldata.co](https://img.shields.io/badge/atypicaldata.co-E2A33B?style=for-the-badge&logo=googleanalytics&logoColor=white)](https://atypicaldata.netlify.app/)
 
-<sub>Última actualización: Agosto 2026</sub>
+<sub>Última actualización: Diciembre 2026</sub>
 
 </div>
