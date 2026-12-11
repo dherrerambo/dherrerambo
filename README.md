@@ -2,7 +2,7 @@
 
 # Diego Ernesto Herrera Malambo
 
-### Data & BI Leader · Estadística Aplicada · Docencia en Analítica
+### Líder de Analítica y BI · Gestión de Red en Salud · Magíster en Estadística Aplicada
 
 📍 Cartagena, Colombia &nbsp;·&nbsp; ✉️ [dherrerambo@gmail.com](mailto:dherrerambo@gmail.com)
 
@@ -13,7 +13,6 @@
 
 ![Sector Salud](https://img.shields.io/badge/12%2B_años-Analítica_en_Salud-0E1A26?style=flat)
 ![Maestría](https://img.shields.io/badge/MSc-Estadística_Aplicada-0E1A26?style=flat&logo=googlescholar&logoColor=E2A33B)
-![Docencia](https://img.shields.io/badge/Docente-Educación_Superior-0E1A26?style=flat&logo=educative&logoColor=E2A33B)
 
 </div>
 
