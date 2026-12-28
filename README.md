@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dherrerambo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dherrerambo/)
 [![GitHub](https://img.shields.io/badge/GitHub-dherrerambo-181717?style=flat&logo=github&logoColor=white)](https://github.com/dherrerambo)
 [![Email](https://img.shields.io/badge/Email-dherrerambo%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dherrerambo@gmail.com)
-[![atypicaldata.co](https://img.shields.io/badge/Fundador·CEO-atypicaldata.co-E2A33B?style=flat&logo=googleanalytics&logoColor=white)](https://atypicaldata.netlify.app/)
+[![atypicaldata.co](https://img.shields.io/badge/Fundador·Consultor-atypicaldata.co-E2A33B?style=flat&logo=googleanalytics&logoColor=white)](https://atypicaldata.netlify.app/)
 
 ![Sector Salud](https://img.shields.io/badge/12%2B_años-Analítica_en_Salud-0E1A26?style=flat)
 ![Maestría](https://img.shields.io/badge/MSc-Estadística_Aplicada-0E1A26?style=flat&logo=googlescholar&logoColor=E2A33B)
@@ -18,7 +18,7 @@
 
 <br>
 
-> Transformo datos complejos en decisiones estratégicas. Con más de 12 años liderando analítica en el sector salud y formación en Administración, Gestión de Proyectos y Estadística Aplicada, he diseñado soluciones de BI y modelos analíticos que redujeron en **30%** los tiempos de entrega de información crítica para la toma de decisiones. Domino Power BI, SQL, Python y Snowflake para convertir grandes volúmenes de datos en información accionable para la alta dirección, y llevo ese conocimiento al aula como docente de educación superior.
+> Transformo datos complejos en decisiones estratégicas. Con más de 12 años en el sector salud, los últimos 11 en una EPS de alcance nacional, y formación en Administración, Gestión de Proyectos y Estadística Aplicada, he diseñado soluciones de BI y modelos analíticos que redujeron en **30%** los tiempos de entrega de información crítica para la toma de decisiones. Domino Power BI, SQL, Python y Snowflake para convertir grandes volúmenes de datos en información accionable para la alta dirección, y llevo ese conocimiento al aula como docente de educación superior.
 
 **Componentes estratégicos:** Gestión Integral de Redes · Analítica Avanzada y Ciencia de Datos · Gestión de Riesgo en Salud · Reportes Normativos · Liderazgo y Transformación Digital
 
@@ -56,13 +56,13 @@
 
 <img src="https://atypicaldata.netlify.app/assets/logo/atypical-icon.png" width="56" align="left" alt="atypicaldata.co">
 
-**[atypicaldata.co](https://atypicaldata.netlify.app/)** · Fundador · CEO
+**[atypicaldata.co](https://atypicaldata.netlify.app/)** · Fundador · Consultor
 *"Información ejecutiva, lista para decidir hoy"*
 
 <br clear="left">
 <br>
 
-Consultoría analítica y de Business Intelligence para dirección ejecutiva: dashboards y KPIs, gobierno de datos, ciencia de datos (modelos predictivos, segmentación, detección de anomalías), automatización de datos y capacitación en Excel, SQL, Power BI y Python. Track record especializado en analítica del sector salud.
+Consultoría independiente en analítica y gestión para salud. Asesoro a un cliente en gestión empresarial y estadística aplicada, aportando mi experiencia de más de 12 años en el sector salud. La propuesta de valor incluye soluciones de BI, previstas para una fase posterior. Dedicación parcial, fuera de horario laboral.
 
 [![Sitio web](https://img.shields.io/badge/Sitio_web-atypicaldata.co-0E1A26?style=flat&logo=googlechrome&logoColor=white)](https://atypicaldata.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-atypicaldata.co%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:atypicaldata.co@gmail.com)
@@ -112,7 +112,8 @@ Documentación de procesos, análisis exploratorio y desarrollo de código, con 
 
 - Coordino el equipo de seguimiento (dos analistas): asigno la carga de trabajo, reviso las evaluaciones de contratos antes de enviarlas a los supervisores y consolido los resultados para la Dirección y la Vicepresidencia de Salud.
 - Diseño las metodologías de evaluación por modalidad (cápita, PGP, evento y paquete), actualizo manuales, procedimientos y formatos del proceso, y respondo requerimientos de entes de control y hallazgos de auditoría interna.
-- Consumo los tableros e indicadores que generan otras áreas y articulo con Cuentas Médicas, Contratación, Tecnologías en Salud y Gobierno de Datos los insumos del seguimiento; soy enlace técnico en las reuniones con prestadores. Los analistas operan el flujo de datos y el dashboard de seguimiento; intervengo ante inconvenientes y en las definiciones de fondo.
+- Aplico analítica avanzada al seguimiento contractual: estimaciones de costos por usuario, análisis de frecuencias de uso de servicios y detección de anomalías en la facturación (servicios con valores irrisorios, valores fuera del promedio y facturación por encima de lo contratado). Elaboro los informes para la Dirección y la Vicepresidencia de Salud.
+- Establecí las definiciones y reglas de negocio del seguimiento, que no existían, y articulo con Cuentas Médicas, Contratación, Tecnologías en Salud y Gobierno de Datos los insumos; soy enlace técnico en las reuniones con prestadores. Los analistas mantienen el flujo de datos y el dashboard; yo valido los resultados e intervengo ante inconvenientes.
 - Puse en marcha el área (planeación de nov. a dic. 2025, operación desde ene. 2026) sin metodologías ni lineamientos previos: hoy cuenta con metodologías, manuales y formatos, y con un repositorio de más de 3.000 informes de seguimiento.
 - Diseñé la arquitectura del flujo de datos y lideré el dashboard de seguimiento a cerca de 900 prestadores y más de 3.000 contratos, que consolida facturación, condiciones de contratación, comparativos mes a mes y los resultados de las evaluaciones mensuales.
 
@@ -181,6 +182,7 @@ Docente de educación superior en analítica de datos, inteligencia de negocios 
 
 1. **A proposed method to validate anomalies detected with unsupervised models** *(Autor principal)*
  IEEE Colombian Caribbean Conference (C3) · Nov. 2023 · [DOI: 10.1109/C358072.2023.10436300](https://ieeexplore.ieee.org/document/10436300)
+ Metodología que luego implementé en mi tesis de maestría.
 
 2. **Detección de anomalías con técnicas no supervisadas: impacto en la implementación de modelos de clasificación** *(Poster)*
  V International Workshop on Applied Statistic and Data Science · Sep. 2023 · [Ver publicación](https://repositorio.utb.edu.co/entities/publication/d14c6f89-bce2-411b-80e6-551c7ba2b039)
